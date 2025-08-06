@@ -1,0 +1,13 @@
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: $spacing;
+}
+
+.text-primary {
+  color: $primary-color;
+}
+
+.text-muted {
+  color: $text-muted;
+}

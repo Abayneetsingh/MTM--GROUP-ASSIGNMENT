@@ -1,0 +1,305 @@
+:root {
+  --color-bg: #0a0a0a;
+  --color-text: #f5f3f0;
+  --color-text-secondary: #cfcac1;
+  --color-gold: #bfa06d;
+  --color-gold-light: #d4af37;
+  --color-border-light: #3a3a3a;
+  --color-shadow: rgba(191, 160, 109, 0.3);
+
+  --font-family-heading: 'Playfair Display', serif;
+  --font-family-body: 'Open Sans', sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-bold: 700;
+
+  --border-radius: 8px;
+  --spacing-unit: 16px;
+
+  --transition-speed: 0.3s;
+}
+
+html {
+  box-sizing: border-box;
+  font-size: 16px;
+  scroll-behavior: smooth;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-family-body);
+  line-height: 1.6;
+}
+
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-family-heading);
+  color: var(--color-gold);
+  font-weight: var(--font-weight-bold);
+  margin-top: calc(var(--spacing-unit) * 2);
+  margin-bottom: var(--spacing-unit);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  line-height: 1.2;
+  text-shadow: 0 0 8px var(--color-gold-light);
+}
+
+h1 { font-size: 3.5rem; }
+h2 { font-size: 2.5rem; }
+h3 { font-size: 2rem; }
+h4 { font-size: 1.5rem; }
+
+/* Paragraphs */
+p {
+  color: var(--color-text-secondary);
+  margin-bottom: var(--spacing-unit);
+  font-weight: var(--font-weight-regular);
+  font-size: 1rem;
+}
+
+/* Links */
+a {
+  color: var(--color-gold-light);
+  text-decoration: none;
+  transition: color var(--transition-speed) ease;
+  font-weight: 600;
+}
+
+a:hover,
+a:focus {
+  color: var(--color-text);
+  text-decoration: underline;
+  outline: none;
+}
+
+/* Lists */
+ul, ol {
+  margin: var(--spacing-unit) 0;
+  padding-left: 2rem;
+}
+
+li {
+  margin-bottom: 0.5rem;
+  color: var(--color-text-secondary);
+  font-weight: var(--font-weight-regular);
+  font-size: 1rem;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  font-family: var(--font-family-heading);
+  font-weight: var(--font-weight-bold);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0.75em 2em;
+  font-size: 1rem;
+  border-radius: var(--border-radius);
+  border: 2px solid var(--color-gold);
+  color: var(--color-gold);
+  background: transparent;
+  cursor: pointer;
+  transition: background-color var(--transition-speed) ease,
+              color var(--transition-speed) ease,
+              box-shadow var(--transition-speed) ease;
+  box-shadow: 0 0 8px transparent;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--color-gold), var(--color-gold-light));
+  border-color: transparent;
+  color: var(--color-bg);
+  box-shadow: 0 0 12px var(--color-gold-light);
+}
+
+.btn:hover,
+.btn:focus {
+  background-color: var(--color-gold-light);
+  color: var(--color-bg);
+  box-shadow: 0 0 12px var(--color-gold-light);
+  outline: none;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background: linear-gradient(135deg, var(--color-gold-light), var(--color-gold));
+  box-shadow: 0 0 20px var(--color-gold-light);
+  outline: none;
+}
+
+/* Forms */
+input,
+select,
+textarea {
+  background-color: transparent;
+  border: 1px solid var(--color-border-light);
+  padding: 0.75em 1em;
+  color: var(--color-text);
+  border-radius: var(--border-radius);
+  font-size: 1rem;
+  font-family: var(--font-family-body);
+  transition: border-color var(--transition-speed) ease, box-shadow var(--transition-speed) ease;
+  width: 100%;
+  max-width: 400px;
+  margin-bottom: var(--spacing-unit);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--color-text-secondary);
+  font-style: italic;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--color-gold-light);
+  box-shadow: 0 0 8px var(--color-gold-light);
+  outline: none;
+}
+
+/* Tables */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 800px;
+  margin-bottom: var(--spacing-unit);
+  color: var(--color-text-secondary);
+  font-size: 1rem;
+  font-family: var(--font-family-body);
+  text-align: left;
+}
+
+thead {
+  background-color: var(--color-border-light);
+  color: var(--color-gold);
+  text-transform: uppercase;
+  font-weight: var(--font-weight-bold);
+}
+
+th, td {
+  padding: 1em;
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+tbody tr:hover {
+  background-color: rgba(191, 160, 109, 0.1);
+}
+
+/* Utility classes */
+
+/* Color */
+.text-primary {
+  color: var(--color-gold) !important;
+}
+.text-secondary {
+  color: var(--color-text-secondary) !important;
+}
+.text-white {
+  color: var(--color-text) !important;
+}
+
+/* Font weight */
+.fw-bold {
+  font-weight: var(--font-weight-bold) !important;
+}
+.fw-regular {
+  font-weight: var(--font-weight-regular) !important;
+}
+
+/* Font size */
+.fs-sm {
+  font-size: 0.875rem !important;
+}
+.fs-md {
+  font-size: 1rem !important;
+}
+.fs-lg {
+  font-size: 1.25rem !important;
+}
+.fs-xl {
+  font-size: 1.5rem !important;
+}
+
+/* Margin spacing (in multiples of spacing unit 16px) */
+.m-0 {
+  margin: 0 !important;
+}
+.m-8 {
+  margin: 8px !important;
+}
+.m-16 {
+  margin: 16px !important;
+}
+.m-24 {
+  margin: 24px !important;
+}
+.m-32 {
+  margin: 32px !important;
+}
+
+/* Padding spacing */
+.p-0 {
+  padding: 0 !important;
+}
+.p-8 {
+  padding: 8px !important;
+}
+.p-16 {
+  padding: 16px !important;
+}
+.p-24 {
+  padding: 24px !important;
+}
+.p-32 {
+  padding: 32px !important;
+}
+
+/* Border */
+.border {
+  border: 1px solid var(--color-border-light) !important;
+}
+.border-gold {
+  border: 1px solid var(--color-gold) !important;
+}
+
+/* Rounded corners */
+.rounded {
+  border-radius: var(--border-radius) !important;
+}
+
+/* Shadows */
+.shadow {
+  box-shadow: 0 4px 6px var(--color-shadow) !important;
+}
+
+/* Responsive container */
+.container {
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--spacing-unit);
+  padding-right: var(--spacing-unit);
+  max-width: 1200px;
+}
+
+/* Scrollbar styling (optional) */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-gold);
+  border-radius: var(--border-radius);
+}
